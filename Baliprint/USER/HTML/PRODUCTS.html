@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BALIPRINT</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+    <link rel="icon" href="../RESOURCES/iconobali.ico">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS/PICTURES.css">
+    <link rel="stylesheet" href="../CSS/INDEX.css">
+    <link rel="stylesheet" href="../CSS/PAGE.css">
+    <link rel="stylesheet" href="../CSS/TXT.css">
+    <link rel="stylesheet" href="../CSS/GALERY.css">
+    <link rel="stylesheet" href="../CSS/INPUTS.css">
+    <link rel="stylesheet" href="../CSS/GALERYPT.css">
+    <link rel="stylesheet" href="../CSS/PICTURE-BOX.css">
+    <link rel="stylesheet" href="../CSS/SPACE.css">
+    <link rel="stylesheet" href="../CSS/WHATSAPP.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        .modal-content {
+            background: white;
+            padding: 25px;
+            width: 320px;
+            border-radius: 15px;
+            text-align: center;
+            font-family: Montserrat;
+        }
+        .cerrar {
+            float: right;
+            font-size: 25px;
+            cursor: pointer;
+        }
+        .precio-burbuja {
+            background: #ee65f3;
+            padding: 12px;
+            border-radius: 20px;
+            font-size: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<!-- MENU -->
+<nav id="IND">
+    <li><img src="../RESOURCES/ICON-ETC/LOGOCIRCULAR.png" alt="logo" class="iconbali"></li>
+
+    <ul class="LIST">
+        <li><a href="./HOME.html" class="BTN">INICIO</a></li>
+
+        <li><a class="BTN">PRODUCTOS</a>
+            <ul>
+                <li><a href="#parrafo1" class="BTN">DTF UV</a></li>
+                <li><a href="#parrafo2" class="BTN">DTF TEXTIL</a></li>
+                <li><a href="#parrafo3" class="BTN">PRODUCTOS TERMINADOS</a></li>
+            </ul>
+        </li>
+
+        <li><a href="./ABOUT-US.html" class="BTN">CONOCENOS</a></li>
+    </ul>
+</nav>
+
+<!-- PRODUCTO 1 -->
+<div class="bk">
+    <h1 id="parrafo1" class="txt3 space4">DTF UV</h1>
+
+    <div class="block space3">
+        <div class="imagenes"> 
+            <div class="container">
+
+                <!-- GALERÍA 1 CORREGIDA -->
+                <div id="start1"><img src="../../../imagenes/dft.jpeg" class="imgP"></div>
+                <div id="slide1"><img src="../../../imagenes/dftv1.webp" class="imgP"></div>
+                <div id="slide2"><img src="../../../imagenes/dftv2.webp" class="imgP"></div>
+                <div id="slide3"><img src="../../../imagenes/dftv3.webp" class="imgP"></div>
+                <div id="slide4"><img src="../../../imagenes/dftv4.png" class="imgP"></div>
+                <div id="slide5"><img src="../../../imagenes/dftv5.jpeg" class="imgP"></div>
+
+                <div class="navigation">
+                    <div class="pictureC"><a href="#slide1"><img src="../../../imagenes/dftv1.webp" class="imgP"></a></div>
+                    <div class="pictureC"><a href="#slide2"><img src="../../../imagenes/dftv2.webp" class="imgP"></a></div>
+                    <div class="pictureC"><a href="#slide3"><img src="../../../imagenes/dftv3.webp" class="imgP"></a></div>
+                    <div class="pictureC"><a href="#slide4"><img src="../../../imagenes/dftv4.png" class="imgP"></a></div>
+                    <div class="pictureC"><a href="#slide5"><img src="../../../imagenes/dftv5.jpeg" class="imgP"></a></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FORMULARIO 1 CORREGIDO -->
+        <div class="galeryproducts2">
+            <div class="container2">
+
+                <h1 class="txt2 space5">COTIZAR</h1>
+
+                <form id="formDTFUV" method="POST">
+
+                    <fieldset class="rad space5">
+                        <legend class="txt4 space5">Seleccione unidad de medida:</legend>
+
+                        <nav class="mm">
+                            <input type="radio" id="uvmetros" name="uvunidad" value="metros">
+                            <label for="uvmetros" class="txt4">Metros</label>
+
+                            <input type="radio" id="uvcentimetros" name="uvunidad" value="centimetros">
+                            <label for="uvcentimetros" class="txt4">Centímetros</label>
+                        </nav>
+                    </fieldset>
+
+                    <p class="txt4 space5">Ingrese el tamaño</p>
+
+                    <div class="in space5">
+                        <label for="uvheigth" class="txt4">Alto:</label>
+                        <input type="number" id="uvheigth">
+
+                        <label for="uvwitdth" class="txt4">Ancho:</label>
+                        <input type="number" id="uvwitdth">
+                    </div>
+
+                    <div class="inp">
+                        <label class="txt4 space5">Precio:</label>
+                        <input type="button" id="uvprice" value="CALCULAR" class="txtbuton">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PRODUCTO 2 -->
+<h1 id="parrafo2" class="txt3 space4">DTF TEXTIL</h1>
+
+<div class="block space3">
+    <div class="galeryproducts1"> 
+        <div class="container">
+            <div id="start1"><img src="../../../imagenes/dft1.jpg" class="imgP"></div>
+            <div id="slide6"><img src="../../../imagenes/dft2.png" class="imgP"></div>
+            <div id="slide7"><img src="../../../imagenes/dft3.jpg" class="imgP"></div>
+            <div id="slide8"><img src="../../../imagenes/dft4.webp" class="imgP"></div>
+            <div id="slide9"><img src="../../../imagenes/dft5.jpg" class="imgP"></div>
+            <div id="slide10"><img src="../../../imagenes/dft6.png" class="imgP"></div>
+
+            <div class="navigation">
+                <div class="pictureC"><a href="#slide6"><img src="../../../imagenes/dft2.png" class="imgP"></a></div>
+                <div class="pictureC"><a href="#slide7"><img src="../../../imagenes/dft3.jpg" class="imgP"></a></div>
+                <div class="pictureC"><a href="#slide8"><img src="../../../imagenes/dft4.webp" class="imgP"></a></div>
+                <div class="pictureC"><a href="#slide9"><img src="../../../imagenes/dft5.jpg" class="imgP"></a></div>
+                <div class="pictureC"><a href="#slide10"><img src="../../../imagenes/dft6.png" class="imgP"></a></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="galeryproducts2">
+        <div class="container2">
+
+            <h1 class="txt2 space5">COTIZAR</h1>
+
+            <form id="formDTFtextil" method="POST">
+
+                <fieldset class="rad space5">
+                    <legend class="txt4 space5">Seleccione unidad de medida:</legend>
+
+                    <nav class="mm">
+                        <input type="radio" id="textilmetros" name="textilunidad" value="metros">
+                        <label for="textilmetros" class="txt4">Metros</label>
+
+                        <input type="radio" id="textilcentimetros" name="textilunidad" value="centimetros">
+                        <label for="textilcentimetros" class="txt4">Centímetros</label>
+                    </nav>
+                </fieldset>
+
+                <p class="txt4 space5">Ingrese el tamaño</p>
+
+                <div class="in space5">
+                    <label class="txt4">Alto:</label>
+                    <input type="number" id="textilheigth">
+
+                    <label class="txt4">Ancho:</label>
+                    <input type="number" id="textilwitdth">
+                </div>
+
+                <div class="inp">
+                    <label class="txt4 space5">Precio:</label>
+                    <input type="button" id="textilprice" value="CALCULAR" class="txtbuton">
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="bk space4">
+
+    <h1 id="parrafo3" class="txt2">PRODUCTOS TERMINADOS</h1>
+
+    <div class="antpt">
+        <div class="pt">
+            <nav>
+        <div class="items">
+</div>
+
+<link rel="stylesheet" href="../CSS/GALERY.css">
+<script src="../JAVASCRIPT/PRODUCTS.js" defer></script>
+
+<div class="gallery">
+
+
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i1.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i2.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i3.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i4.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i5.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i6.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i7.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i8.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i9.jpg" class="zoom" data-name="TODO">
+  <img src="../RESOURCES/GALLERY/PRODUCTOSTERMINADOS/i10.jpg" class="zoom" data-name="TODO">
+
+</div>
+
+<div id="lightbox">
+  <span id="closeBtn">&times;</span>
+  <img id="lightbox-img">
+</div>
+
+                </div>
+            </nav>
+        </div>
+    </div>
+
+  
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/5510319068" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- FULLSCREEN PREVIEW -->
+<div class="preview-box">
+    <div class="details txt4">
+        <span class="titles">Categoria: <p>Not defined</p></span>
+        <span class="icon fas fa-times"></span>
+    </div>
+    <div class="picture">
+        <img src="">
+    </div>
+</div>
+
+<div class="shadow"></div>
+
+<!-- SCRIPTS -->
+<script src="../JAVASCRIPT/PRODUCTS.js"></script>
+<script src="../JAVASCRIPT/PRODTERM.js"></script>
+
+<!-- MODAL -->
+<div id="modalCotizacion" class="modal">
+    <div class="modal-content">
+        <span id="cerrarModal" class="cerrar">&times;</span>
+
+        <h2>Cotización</h2>
+
+        <p><strong>Tipo de impresión:</strong> <span id="mTipo"></span></p>
+        <p><strong>Unidad seleccionada:</strong> <span id="mUnidad"></span></p>
+        <p><strong>Tamaño ingresado:</strong> <span id="mTamano"></span></p>
+        <p><strong>Precio por cm²:</strong> <span id="mPrecioUnidad"></span></p>
+
+        <div class="precio-burbuja">
+            <b>Total:</b> $<span id="mTotal"></span>
+        </div>
+    </div>
+</div>
+
+<script>
+/* =========================
+   FUNCIONES MODAL
+========================= */
+
+function mostrarModal(tipo, unidad, alto, ancho, precioUnidad, total) {
+    document.getElementById("mTipo").textContent = tipo;
+    document.getElementById("mUnidad").textContent = unidad;
+    document.getElementById("mTamano").textContent = alto + " x " + ancho + " cm";
+    document.getElementById("mPrecioUnidad").textContent = precioUnidad;
+    document.getElementById("mTotal").textContent = total;
+
+    document.getElementById("modalCotizacion").style.display = "flex";
+}
+
+document.getElementById("cerrarModal").onclick = function () {
+    document.getElementById("modalCotizacion").style.display = "none";
+};
+
+/* =========================
+   DTF UV
+========================= */
+
+document.getElementById("uvprice").addEventListener("click", function () {
+
+    let alto = parseFloat(document.getElementById("uvheigth").value);
+    let ancho = parseFloat(document.getElementById("uvwitdth").value);
+    let unidad = document.querySelector('input[name="uvunidad"]:checked');
+
+    if (!unidad) return mostrarModal("DTF UV","-","-","-","-","Seleccione una unidad");
+    if (isNaN(alto) || isNaN(ancho) || alto <= 0 || ancho <= 0)
+        return mostrarModal("DTF UV",unidad.value,"-","-","-","Medidas inválidas");
+
+    if (unidad.value === "metros"){ alto *=100; ancho*=100; }
+
+    const precioCM2=0.1034;
+    let total=Math.round(alto*ancho*precioCM2);
+
+    mostrarModal("DTF UV",unidad.value,alto,ancho,"$"+precioCM2,total);
+});
+
+/* =========================
+   DTF TEXTIL
+========================= */
+
+document.getElementById("textilprice").addEventListener("click", function () {
+
+    let alto = parseFloat(document.getElementById("textilheigth").value);
+    let ancho = parseFloat(document.getElementById("textilwitdth").value);
+    let unidad = document.querySelector('input[name="textilunidad"]:checked');
+
+    if (!unidad) return mostrarModal("DTF TEXTIL","-","-","-","-","Seleccione una unidad");
+    if (isNaN(alto) || isNaN(ancho) || alto <= 0 || ancho <= 0)
+        return mostrarModal("DTF TEXTIL",unidad.value,"-","-","-","Medidas inválidas");
+
+    if(unidad.value==="metros"){ alto*=100; ancho*=100; }
+
+    const precioCM2=0.0310;
+    let total=Math.round(alto*ancho*precioCM2);
+
+    mostrarModal("DTF TEXTIL",unidad.value,alto,ancho,"$"+precioCM2,total);
+});
+</script>
+
+</body>
+</html>

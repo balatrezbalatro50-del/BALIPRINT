@@ -1,0 +1,14 @@
+.maps{
+    width: 45vw;
+    height: 30vw;
+    border: 1%;
+    border-radius: 10%;
+    border-color: #cc208e;
+}
+.mapa{
+    display: flex;
+    flex-wrap: wrap;    
+    gap: 4vw;             
+    justify-content: center;
+    margin: 0 auto;
+}
